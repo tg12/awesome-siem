@@ -75,6 +75,7 @@ For at-home implementations
 
 - Misc threat intelligence stuff
 	- [Team Cymru: Digital Risk Management - Digital Threat Assessment and Tools](https://www.team-cymru.com/)
+	- [CVE PoC Search](https://labs.jamessawyer.co.uk/cves/) - Search public GitHub proof-of-concept repositories by CVE identifier, with 30,000+ CVEs indexed and updated daily.
 
 - SOAR - security orchestration automation response 
 	- [Tines | Smart, secure workflows](https://www.tines.com/) 
